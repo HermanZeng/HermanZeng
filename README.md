@@ -2,7 +2,7 @@
 
 **Distributed storage & AI infrastructure** · Senior Software Engineer at Alibaba Cloud
 
-I build object storage systems on the OSS team. My work covers metadata analytics, distributed metering, and write quotas for AI agent sandboxes. I’m currently exploring KV cache placement and reuse in LLM inference.
+I work on asynchronous metadata analytics for exabyte-scale object storage and storage isolation for AI agents. I’m currently exploring KV cache placement and reuse in LLM inference.
 
 [Personal website ↗](https://hermanzeng.github.io/) &nbsp; · &nbsp; [Research](https://hermanzeng.github.io/#research) &nbsp; · &nbsp; [Merged contributions](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3AHermanZeng+is%3Amerged)
 
@@ -17,4 +17,4 @@ I build object storage systems on the OSS team. My work covers metadata analytic
 [FAGR: An Efficient File-aware Graph Recovery Scheme for Erasure Coded Cloud Storage Systems](https://doi.org/10.1109/ICCD50377.2020.00033)  
 IEEE ICCD 2020 · **Best Paper, Computer Systems track**
 
-Co-inventor of [a distributed transaction processing method](https://patents.google.com/patent/CN115617465B/en) · CN115617465B
+Co-inventor on a granted patent in distributed transaction processing.
